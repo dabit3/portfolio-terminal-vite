@@ -1,0 +1,47 @@
+{
+  "ascii": [
+    "███╗   ██╗ █████╗ ██████╗ ███████╗██████╗     ██████╗  █████╗ ██████╗ ██╗████████╗",
+    "████╗  ██║██╔══██╗██╔══██╗██╔════╝██╔══██╗    ██╔══██╗██╔══██╗██╔══██╗██║╚══██╔══╝",
+    "██╔██╗ ██║███████║██║  ██║█████╗  ██████╔╝    ██║  ██║███████║██████╔╝██║   ██║   ",
+    "██║╚██╗██║██╔══██║██║  ██║██╔══╝  ██╔══██╗    ██║  ██║██╔══██║██╔══██╗██║   ██║   ",
+    "██║ ╚████║██║  ██║██████╔╝███████╗██║  ██║    ██████╔╝██║  ██║██████╔╝██║   ██║   ",
+    "╚═╝  ╚═══╝╚═╝  ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═╝   ╚═╝   "
+  ],
+  "title": "Nader's Terminal",
+  "name": "Nader",
+  "username": "guest",
+  "hostname": "nader.dev",
+  "password": "hackerman",
+  "repoLink": "https://github.com/naderdabit/terminal-portfolio",
+  "social": {
+    "email": "nader@example.com",
+    "github": "naderdabit",
+    "linkedin": "naderdabit"
+  },
+  "aboutGreeting": "Hey there! I'm Nader — a developer who loves building cool things.\nI'm passionate about creating elegant solutions to complex problems.\nWhen I'm not coding, you'll find me exploring new technologies and side projects.",
+  "projects": [
+    {
+      "name": "Terminal Portfolio",
+      "description": "This very website — a customizable terminal-styled portfolio",
+      "link": "https://github.com/naderdabit/terminal-portfolio"
+    },
+    {
+      "name": "AI Code Assistant",
+      "description": "An intelligent coding companion powered by machine learning",
+      "link": "https://github.com/naderdabit/ai-assistant"
+    },
+    {
+      "name": "Real-time Chat App",
+      "description": "WebSocket-based messaging platform with end-to-end encryption",
+      "link": "https://github.com/naderdabit/chat-app"
+    }
+  ],
+  "colors": {
+    "background": "#0d0d0d",
+    "foreground": "#e0e0e0",
+    "prompt": "#00ff9f",
+    "accent": "#ff00ff",
+    "error": "#ff4444",
+    "link": "#00d4ff"
+  }
+}
